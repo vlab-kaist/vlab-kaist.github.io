@@ -388,7 +388,7 @@ if (shouldRun('icons')) {
   <text x="80" y="570" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#6b6b80">2026 AI 종목</text>
   <text x="300" y="534" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="36" font-weight="700" fill="#f2f2f7">280 : 210</text>
   <text x="300" y="570" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="19" fill="#6b6b80">2026 과학퀴즈</text>
-  <text x="1120" y="570" text-anchor="end" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#6b6b80">vlab-kaist.github.io</text>
+  <text x="1120" y="570" text-anchor="end" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="20" fill="#6b6b80">vlab.club</text>
 </svg>`;
 	await sharp(Buffer.from(og))
 		.png({ quality: 90 })

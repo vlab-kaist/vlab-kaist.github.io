@@ -31,7 +31,7 @@ Answered items are already in the site. What follows is what remains.
 예전 사이트가 2022년은 두 종목 모두 우승이라고 적어두었고, 그대로 옮겼습니다.
 2023~2025는 동아리가 확인해줬지만 2022는 아직입니다.
 
-- [ ] 2022 과학퀴즈 / AI 종목 각각 승패가 맞나요?
+- [x] 2022 과학퀴즈 / AI 종목 각각 승패가 맞나요? — 맞음 (2026-12 확인)
 
 ### 3. 프로젝트 · 생활 페이지 — 확인할 것
 
@@ -39,7 +39,7 @@ Answered items are already in the site. What follows is what remains.
 채웠고, 아래는 아직 확인이 덜 된 부분입니다.
 
 - [ ] 2026 BlackOut 대회의 공식 이름 (지금은 '2026 IST-TECH · BlackOut')
-- [ ] IT ARENA DATATHON '1위 · 3위' = Vlab 두 팀이 각각 1위, 3위라는 뜻이 맞나요?
+- [x] IT ARENA DATATHON '1위 · 3위' = Vlab 두 팀이 각각 1위, 3위 — 맞음
 - [ ] IST-TECH 2025·2026 대회가 열린 달 (지금 연혁에는 연도만 적음)
 - [ ] 생활 페이지 자리표시 사진 3장 — 받으면 `images.source/`에 넣고 `npm run images`, 그다음
       `LifeGrid.svelte`의 IMAGES·LAYOUT과 사전의 `life.captions`에 추가하고 `life.upcoming`에서 지움
@@ -103,8 +103,9 @@ Answered items are already in the site. What follows is what remains.
 
 ### 6. 커스텀 도메인
 
-- [ ] 원하는 주소가 정해지면 알려주세요. `src/lib/config.ts` 의 `SITE_URL` 한 줄과 `static/CNAME`
-      추가로 끝납니다. (OG 태그·사이트맵·canonical이 전부 이 값을 씁니다.)
+- [x] `vlab.club` (Cloudflare 등록). Pages 설정의 Custom domain에 연결, HTTPS 강제 켬.
+      `SITE_URL`·`robots.txt`·공유 카드(og.png) 주소도 `vlab.club`으로 바꿈.
+      Actions 배포라 `static/CNAME` 파일은 필요 없습니다 — 도메인은 Pages 설정에서 관리.
 
 ### 7. 공개 전: 사진 속 인물 동의
 
@@ -159,6 +160,6 @@ Answered items are already in the site. What follows is what remains.
 
 ## 배포할 때 (저장소 관리자)
 
-- [ ] **Settings → Pages → Source 를 "GitHub Actions" 로 변경**
+- [x] **Settings → Pages → Source 를 "GitHub Actions" 로 변경** (2026-12-02)
       이걸 하지 않으면 배포 워크플로가 초록불로 통과해도 사이트에 아무것도 올라가지 않습니다.
 - [ ] 기존 `gh-pages` 브랜치 정리
