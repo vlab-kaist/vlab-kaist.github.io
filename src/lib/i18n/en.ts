@@ -154,8 +154,8 @@ export const en: Dict = {
 				group: 'game',
 				name: 'Rocket League',
 				tagline: '2025 AI event · won 3–0',
-				body: 'We built our own training framework on rlgym-ppo, so one config file runs one experiment. Agents trained by self-play across many parallel environments, and we also tried supervised and offline reinforcement learning on replay data. Models played each other in an internal rating league.',
-				tags: ['PPO', 'Self-play', 'RLGym']
+				body: 'The final model started from behaviour cloning on match data that mixed the play of several of our models, then was fine-tuned with PPO. Training ran on our own framework built on rlgym-ppo, with self-play across many parallel environments, and models played each other in an internal rating league.',
+				tags: ['Behaviour cloning', 'PPO', 'Self-play']
 			},
 			{
 				id: 'melee',
