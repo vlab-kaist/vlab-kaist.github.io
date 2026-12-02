@@ -154,7 +154,7 @@ export const en: Dict = {
 				group: 'game',
 				name: 'Rocket League',
 				tagline: '2025 AI event · won 3–0',
-				body: 'The final model started from behaviour cloning on match data that mixed the play of several of our models, then was fine-tuned with PPO. Training ran on our own framework built on rlgym-ppo, with self-play across many parallel environments, and models played each other in an internal rating league.',
+				body: 'Behaviour cloning blended the play of several models, then reinforcement learning fine-tuned the result.',
 				tags: ['Behaviour cloning', 'PPO', 'Self-play']
 			},
 			{

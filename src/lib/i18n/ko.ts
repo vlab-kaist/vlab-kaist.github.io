@@ -156,7 +156,7 @@ export const ko: Dict = {
 				group: 'game',
 				name: '로켓리그',
 				tagline: '2025 카포전 AI 종목 · 3:0 승',
-				body: '여러 모델의 플레이를 섞은 대전 데이터로 behavior cloning 사전학습을 하고, 그 정책을 PPO로 fine-tuning해 최종 모델을 만들었습니다. 학습은 rlgym-ppo를 바탕으로 직접 만든 프레임워크에서 수많은 병렬 환경과 self-play로 돌렸고, 모델끼리는 내부 레이팅 리그에서 겨뤘습니다.',
+				body: '여러 모델의 플레이를 behavior cloning으로 섞은 뒤, 강화학습으로 fine-tuning했습니다.',
 				tags: ['Behavior cloning', 'PPO', 'Self-play']
 			},
 			{
