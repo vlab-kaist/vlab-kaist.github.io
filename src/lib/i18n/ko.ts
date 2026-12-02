@@ -195,8 +195,8 @@ export const ko: Dict = {
 				id: 'rlbot-2025',
 				group: 'competition',
 				name: 'RLBot Championship 2025',
-				tagline: 'ML 부문 결승 진출',
-				body: '로켓리그 봇 국제 대회. 강화학습으로 만든 봇으로 머신러닝 부문 결승까지 올랐습니다.',
+				tagline: '출전',
+				body: '로켓리그 봇 국제 대회. 강화학습으로 만든 봇으로 머신러닝 부문에 출전했습니다.',
 				tags: ['로켓리그', '국제 대회']
 			},
 			{
@@ -293,8 +293,8 @@ export const ko: Dict = {
 			},
 			{
 				date: '2025',
-				title: 'RLBot Championship 2025 ML 부문 결승 진출',
-				body: '동아리에서 만든 로켓리그 봇이 국제 대회 머신러닝 부문 결승까지 진출.'
+				title: 'RLBot Championship 2025 출전',
+				body: '동아리에서 만든 로켓리그 봇으로 국제 대회 머신러닝 부문에 출전.'
 			},
 			{
 				date: '2024.09',

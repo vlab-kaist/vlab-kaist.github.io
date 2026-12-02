@@ -193,8 +193,8 @@ export const en: Dict = {
 				id: 'rlbot-2025',
 				group: 'competition',
 				name: 'RLBot Championship 2025',
-				tagline: 'Reached the ML finals',
-				body: 'An international Rocket League bot competition. Our reinforcement-learning bot made the finals of the machine learning division.',
+				tagline: 'Competed',
+				body: 'An international Rocket League bot competition. We entered our reinforcement-learning bot in the machine learning division.',
 				tags: ['Rocket League', 'International']
 			},
 			{
@@ -291,8 +291,8 @@ export const en: Dict = {
 			},
 			{
 				date: '2025',
-				title: 'RLBot Championship 2025: reached the ML finals',
-				body: 'Our Rocket League bot made it to the machine learning finals of an international competition.'
+				title: 'Competed in RLBot Championship 2025',
+				body: 'Entered our Rocket League bot in the machine learning division of an international competition.'
 			},
 			{
 				date: '2024.09',
