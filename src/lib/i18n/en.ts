@@ -127,51 +127,130 @@ export const en: Dict = {
 	},
 	projects: {
 		heading: 'What we have built so far',
-		lead: 'From competition AI to tools for our own learning, we build it and keep it on GitHub.',
+		lead: 'The games of the AI event, the competitions we enter, and what we build for ourselves.',
+		groups: {
+			game: {
+				heading: 'Games we have played',
+				lead: 'The AI event changes its game every year. We build the training environment and the agent ourselves.'
+			},
+			competition: { heading: 'Competitions' },
+			other: { heading: 'Other projects' }
+		},
 		items: [
 			{
-				id: 'flex',
-				name: 'Flex',
-				tagline: 'The Rocket League agent that won 2025 three–nil',
-				body: 'The Rocket League agent that beat POSTECH 3–0 in 2025. Trained with reinforcement learning, then finished with behaviour cloning (BC) on hundreds of samples and fine-tuning. Reached the ML finals of the RLBot Championship 2025.',
-				tags: ['Reinforcement learning', 'Self-play', 'Python'],
-				image: 'rocketleague',
-				imageAlt: 'The 2025 AI event, Rocket League. Flex leads POSTECH 1–0.',
+				id: 'mariokart',
+				group: 'game',
+				name: 'Mario Kart Wii',
+				tagline: '2026 AI event · won 2–0',
+				body: 'We built the training environment ourselves on top of the Dolphin emulator. It reads the kart, item and hazard state straight from game memory, and rewards swap in from a config file. A Transformer policy that takes on-screen objects as tokens was trained with PPO, and we raced a separately tuned model for each group of courses.',
+				tags: ['PPO', 'Transformer', 'Dolphin'],
+				image: 'kapo-2026-ai',
+				imageAlt:
+					'Broadcast of the 2026 AI event: Mario Kart Wii split four ways, each kart driven by one school’s AI.',
 				featured: true
 			},
 			{
-				id: 'mariokart',
-				name: 'Mario Kart AI',
-				tagline: 'The Mario Kart agent that won 2026 two–nil',
-				body: 'An AI that drives Mario Kart Wii by itself. In the 2026 AI event it took rounds one and two back to back and beat POSTECH 2–0.',
-				tags: ['Game AI', 'Mario Kart Wii']
-			},
-			{
-				id: 'neopjuki',
-				name: 'Neopjuki',
-				tagline: 'A Puoribor agent',
-				body: 'An agent for Puoribor, the board game set as the AI event task in 2022–2023. Search, with a neural network on top.',
-				tags: ['Search', 'Neural networks', 'Python']
+				id: 'rocketleague',
+				group: 'game',
+				name: 'Rocket League',
+				tagline: '2025 AI event · won 3–0',
+				body: 'We built our own training framework on rlgym-ppo, so one config file runs one experiment. Agents trained by self-play across many parallel environments, and we also tried supervised and offline reinforcement learning on replay data. Models played each other in an internal rating league.',
+				tags: ['PPO', 'Self-play', 'RLGym']
 			},
 			{
 				id: 'melee',
-				name: 'Melee-PPO',
-				tagline: 'Reinforcement learning for a fighting game',
-				body: 'Learning a real-time fighting game with PPO.',
-				tags: ['PPO', 'Reinforcement learning']
+				group: 'game',
+				name: 'Super Smash Bros. Melee',
+				tagline: '2024 AI event',
+				body: 'A PPO self-play league running on Dolphin and libmelee, alongside a model trained on replays and a rule-based agent.',
+				tags: ['PPO', 'Self-play', 'Supervised learning']
+			},
+			{
+				id: 'loq',
+				group: 'game',
+				name: 'Loq',
+				tagline: '2023 AI event',
+				body: 'Loq (League of Quoridor), a board game built on Quoridor. We wrote a multithreaded MCTS in C++ and trained a neural network by self-play.',
+				tags: ['MCTS', 'Self-play', 'C++']
+			},
+			{
+				id: 'puoribor',
+				group: 'game',
+				name: 'Puoribor',
+				tagline: '2022 AI event',
+				body: 'A board game built on Quoridor. We wrote a match server and a web client, collected game records, and trained an agent that pairs MCTS with a neural network.',
+				tags: ['MCTS', 'Neural networks', 'Python']
+			},
+			{
+				id: 'kapo',
+				group: 'competition',
+				name: 'KAIST-\u2060POSTECH Science War',
+				tagline: '2022–2026',
+				body: 'Every September we enter the AI event and the Science Quiz. In 2026 we won both. Each year’s result is in the history.',
+				tags: ['AI event', 'Science Quiz']
+			},
+			{
+				id: 'rlbot-2025',
+				group: 'competition',
+				name: 'RLBot Championship 2025',
+				tagline: 'Reached the ML finals',
+				body: 'An international Rocket League bot competition. Our reinforcement-learning bot made the finals of the machine learning division.',
+				tags: ['Rocket League', 'International']
+			},
+			{
+				id: 'isttech-2026-blackout',
+				group: 'competition',
+				name: '2026 IST-TECH · BlackOut',
+				tagline: 'Winner',
+				body: 'We ported the rules of the Unity game BlackOut to a bit-exact parallel simulator in C++ to train far faster, and built the agent with PPO league training.',
+				tags: ['PPO', 'Multi-agent', 'C++']
+			},
+			{
+				id: 'isttech-2026-datathon',
+				group: 'competition',
+				name: '2026 IST-TECH IT ARENA DATATHON',
+				tagline: '1st and 3rd place',
+				body: 'Sound event detection on FPS game audio: finding gunshots, reloads, footsteps and more in 20 ms frames. Two Vlab teams took first and third.',
+				tags: ['Audio', 'Datathon']
+			},
+			{
+				id: 'isttech-2025',
+				group: 'competition',
+				name: '2025 IST-TECH AI Video Game Project',
+				tagline: 'Winner',
+				body: 'Agents race through the game Immortal Suffering, defeating enemies on the way to the goal as fast as they can.',
+				tags: ['Reinforcement learning', 'Game AI']
 			},
 			{
 				id: 'nn101',
+				group: 'other',
 				name: 'NN101',
 				tagline: 'A deep learning course for new members',
 				body: 'Regression first, then classification, MLPs, CNNs, RNNs and Transformers. Materials and assignments go out weekly, with live sessions alongside. It became the AI Winter Camp in January 2026.',
 				tags: ['Teaching', 'Curriculum']
 			},
 			{
+				id: 'pikachu',
+				group: 'other',
+				name: 'Pikachu Volleyball',
+				tagline: 'A reinforcement learning project for new members',
+				body: 'Set in the classic game Pikachu Volleyball: new members design their own reward functions and train an agent with PPO self-play.',
+				tags: ['Teaching', 'PPO']
+			},
+			{
+				id: 'servers',
+				group: 'other',
+				name: 'Club GPU servers',
+				tagline: 'Shared training machines and a monitoring bot',
+				body: 'We run several GPU servers that members share. Each one reports its usage, and a Discord bot shows who is using what.',
+				tags: ['Infrastructure', 'Discord bot']
+			},
+			{
 				id: 'vlms',
+				group: 'other',
 				name: 'VLMS',
 				tagline: 'Our learning archive',
-				body: 'Seminar material and worked concepts, collected in one public place.',
+				body: 'Seminar material and worked concepts, built into a public wiki with Quartz.',
 				tags: ['Archive', 'Wiki']
 			}
 		]
@@ -180,6 +259,12 @@ export const en: Dict = {
 		heading: 'History',
 		lead: 'From 2022 to now',
 		entries: [
+			{
+				date: '2026',
+				title: '2026 IST-TECH: won BlackOut, 1st and 3rd at the datathon',
+				body: 'Won the BlackOut AI competition. At the IT ARENA DATATHON, two teams took first and third.',
+				highlight: true
+			},
 			{
 				date: '2026.09',
 				title: '2026 KAIST-\u2060POSTECH Science War: won the AI event and the Science Quiz',
@@ -200,8 +285,14 @@ export const en: Dict = {
 			},
 			{
 				date: '2025',
-				title: 'Flex reaches the RLBot Championship ML finals',
-				body: 'Our Rocket League agent made it to the machine learning finals of an international competition.'
+				title: 'Won the 2025 IST-TECH AI Video Game Project',
+				body: 'Our agent reached the goal fastest in the game Immortal Suffering.',
+				highlight: true
+			},
+			{
+				date: '2025',
+				title: 'RLBot Championship 2025: reached the ML finals',
+				body: 'Our Rocket League bot made it to the machine learning finals of an international competition.'
 			},
 			{
 				date: '2024.09',
@@ -241,7 +332,13 @@ export const en: Dict = {
 				title: 'Spring Picnic',
 				alt: 'Vlab members gathered together on a picnic mat on the KAIST campus lawn'
 			}
-		]
+		],
+		upcoming: [
+			{ title: 'Festival booth: play against our AI' },
+			{ title: 'Vlab photo booth' },
+			{ title: "Our own Ren'Py game" }
+		],
+		photoPending: 'Photo coming soon'
 	},
 	join: {
 		heading: 'We are looking for people',

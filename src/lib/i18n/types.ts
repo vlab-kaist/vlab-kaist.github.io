@@ -66,14 +66,19 @@ export interface Sponsor {
 	height?: number;
 }
 
+/** Which section of the projects page a card sits in. */
+export type ProjectGroup = 'game' | 'competition' | 'other';
+
 export interface Project {
 	id: string;
+	group: ProjectGroup;
 	name: string;
 	tagline: string;
 	body: string;
 	tags: string[];
 	/** Shown on the featured card only. A key of images.ts, so a typo or a
-	 *  removed photo fails the type check instead of rendering a broken image. */
+	 *  removed photo fails the type check instead of rendering a broken image.
+	 *  At most one featured project, and it sits at the top of its group. */
 	image?: ImageName;
 	imageAlt?: string;
 	featured?: boolean;
@@ -166,8 +171,13 @@ export interface Dict {
 	projects: {
 		heading: string;
 		lead: string;
+		/** Section headings, in page order. A project names its section with
+		 *  `group`; a section with no projects is not rendered. */
+		groups: Record<ProjectGroup, { heading: string; lead?: string }>;
 		/** No per-project repo links: most of the repos that matter are
-		 *  private, and the org link in the footer covers the public ones. */
+		 *  private, and the org link in the footer covers the public ones.
+		 *  Only work the club wrote goes here — a fork of someone else's repo
+		 *  is credited as what it is built on, never listed as a project. */
 		items: Project[];
 	};
 	history: {
@@ -183,6 +193,12 @@ export interface Dict {
 		 *  chatty sense ("you fight better on a full stomach") and the club wanted
 		 *  the page to read straight. `alt` is unaffected — it is not decoration. */
 		captions: { title: string; alt: string }[];
+		/** Occasions whose photos have not arrived yet. Shown after the photos
+		 *  as captioned placeholder tiles; when a photo lands, it moves into
+		 *  `captions` and LifeGrid's IMAGES/LAYOUT, and leaves this list. */
+		upcoming: { title: string }[];
+		/** Text inside a placeholder tile. */
+		photoPending: string;
 	};
 	join: {
 		heading: string;

@@ -18,7 +18,7 @@ Answered items are already in the site. What follows is what remains.
 - [x] **2026 단체 사진 / 시상 사진** — 받은 사진 한 장(`team-2026`, 상을 들고 찍은 단체 사진)을 홈 히어로와
       함께하기 페이지에 같이 씀. 다른 컷이 생기면 한쪽만 바꿔도 됨: `images.source/` 에 넣고 `IMAGES` 에
       등록한 뒤 해당 `<PhotoSlot name="...">` 과 alt(`hero.imageAlt` / `join.imageAlt`) 교체
-- [ ] 마리오카트 AI 카드: 이름 없음·저장소 비공개로 올림. 방법(강화학습/휴리스틱, 학습 규모)을 한 줄 주면 본문에 추가
+- [x] 마리오카트 카드: 방법(Dolphin 기반 자체 환경, Transformer 정책 + PPO, 코스 그룹별 모델)을 `kart20-lite` 저장소 기록에서 옮겨 적음. 모델 이름은 일부러 쓰지 않음
 
 ### 1-1. 모집 기간
 
@@ -32,6 +32,20 @@ Answered items are already in the site. What follows is what remains.
 2023~2025는 동아리가 확인해줬지만 2022는 아직입니다.
 
 - [ ] 2022 과학퀴즈 / AI 종목 각각 승패가 맞나요?
+
+### 3. 프로젝트 · 생활 페이지 — 확인할 것
+
+프로젝트 페이지를 '해본 게임 / 참여한 대회 / 그 외 프로젝트'로 나눴습니다. 저장소 기록과 동아리 답변으로
+채웠고, 아래는 아직 확인이 덜 된 부분입니다.
+
+- [ ] 2026 BlackOut 대회의 공식 이름 (지금은 '2026 IST-TECH · BlackOut')
+- [ ] IT ARENA DATATHON '1위 · 3위' = Vlab 두 팀이 각각 1위, 3위라는 뜻이 맞나요?
+- [ ] IST-TECH 2025·2026 대회가 열린 달 (지금 연혁에는 연도만 적음)
+- [ ] 생활 페이지 자리표시 사진 3장 — 받으면 `images.source/`에 넣고 `npm run images`, 그다음
+      `LifeGrid.svelte`의 IMAGES·LAYOUT과 사전의 `life.captions`에 추가하고 `life.upcoming`에서 지움
+  - 학생문화제 부스(2024 대난투 · 2026 마리오카트, 사람 vs AI)
+  - Vlab 네컷
+  - 직접 만든 Ren'Py 게임
 
 ### 4. KAIST 전산학부 로고 — 사용 승인 확인 필요
 
