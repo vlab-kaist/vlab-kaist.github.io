@@ -129,53 +129,130 @@ export const ko: Dict = {
 	},
 	projects: {
 		heading: '지금까지 만들어온 것',
-		lead: '대회를 위한 AI부터 내부 학습용까지 만들어 깃허브에 저장합니다.',
+		lead: '카포전 AI 종목에 나온 게임부터 외부 대회, 동아리 안에서 쓰는 것까지.',
+		groups: {
+			game: {
+				heading: '해본 게임',
+				lead: '매년 바뀌는 카포전 AI 종목 게임. 학습 환경부터 에이전트까지 직접 만듭니다.'
+			},
+			competition: { heading: '참여한 대회' },
+			other: { heading: '그 외 프로젝트' }
+		},
 		items: [
 			{
-				id: 'flex',
-				name: 'Flex',
-				tagline: '2025 카포전을 3:0으로 이긴 로켓리그 에이전트',
-				body: '2025 카포전을 3:0으로 이긴 로켓리그 에이전트. 강화학습 기반의 학습과 수백 개의 데이터를 활용한 행동 복제(BC)와 파인튜닝으로 마무리. RLBot Championship 2025 ML 부문 결승 진출.',
-				tags: ['강화학습', 'Self-play', 'Python'],
-				image: 'rocketleague',
+				id: 'mariokart',
+				group: 'game',
+				name: '마리오카트 Wii',
+				tagline: '2026 카포전 AI 종목 · 2:0 승',
+				body: 'Dolphin 에뮬레이터 위에 학습 환경을 직접 만들었습니다. 게임 메모리에서 카트·아이템·장애물 상태를 읽어 오고, 보상은 설정 파일로 갈아 끼울 수 있게 했습니다. 화면 속 물체를 토큰으로 받는 Transformer 정책을 PPO로 학습하고, 코스 그룹마다 따로 다듬은 모델로 출전했습니다.',
+				tags: ['PPO', 'Transformer', 'Dolphin'],
+				image: 'kapo-2026-ai',
 				imageAlt:
-					'2025 카포전 AI 종목 로켓리그 경기 화면. Flex가 POSTECH을 상대로 1:0으로 앞서고 있다.',
+					'2026 카포전 AI 종목 중계 화면. 마리오카트 Wii 화면 네 개에서 양교 AI가 카트를 몰고 있다.',
 				featured: true
 			},
 			{
-				// No project name — the club calls it what it is.
-				id: 'mariokart',
-				name: '마리오카트 AI',
-				tagline: '2026 카포전을 2:0으로 이긴 마리오카트 에이전트',
-				body: '마리오카트 Wii를 직접 주행하는 AI. 2026 카포전 AI 종목에서 1, 2라운드를 연달아 따내 POSTECH에 2:0 승리.',
-				tags: ['게임 AI', '마리오카트 Wii']
-			},
-			{
-				id: 'neopjuki',
-				name: 'Neopjuki',
-				tagline: 'Puoribor 에이전트',
-				body: '2022–2023년 AI 종목 과제였던 보드게임 Puoribor용 에이전트. 탐색에 신경망을 결합.',
-				tags: ['탐색', '신경망', 'Python']
+				id: 'rocketleague',
+				group: 'game',
+				name: '로켓리그',
+				tagline: '2025 카포전 AI 종목 · 3:0 승',
+				body: '여러 모델의 플레이를 behavior cloning으로 섞은 뒤, 강화학습으로 fine-tuning했습니다.',
+				tags: ['Behavior cloning', 'PPO', 'Self-play']
 			},
 			{
 				id: 'melee',
-				name: 'Melee-PPO',
-				tagline: '대전 격투 게임 강화학습',
-				body: 'PPO를 이용해 실시간 대전 게임을 학습.',
-				tags: ['PPO', '강화학습']
+				group: 'game',
+				name: '대난투 Melee',
+				tagline: '2024 카포전 AI 종목',
+				body: 'Dolphin과 libmelee 위에서 PPO self-play 리그를 돌렸습니다. 리플레이로 지도학습한 모델과 규칙 기반 에이전트도 함께 만들었습니다.',
+				tags: ['PPO', 'Self-play', '지도학습']
+			},
+			{
+				id: 'loq',
+				group: 'game',
+				name: 'Loq',
+				tagline: '2023 카포전 AI 종목',
+				body: 'Quoridor를 변형한 보드게임 Loq(League of Quoridor). C++로 멀티스레드 MCTS를 직접 짜고, self-play로 신경망을 학습했습니다.',
+				tags: ['MCTS', 'Self-play', 'C++']
+			},
+			{
+				id: 'puoribor',
+				group: 'game',
+				name: 'Puoribor',
+				tagline: '2022 카포전 AI 종목',
+				body: 'Quoridor를 변형한 보드게임. 경기 서버와 웹 클라이언트를 만들고, 기보를 모아 MCTS와 신경망을 결합한 에이전트를 학습했습니다.',
+				tags: ['MCTS', '신경망', 'Python']
+			},
+			{
+				id: 'kapo',
+				group: 'competition',
+				name: '카포전',
+				tagline: 'KAIST-POSTECH 학생대제전 · 2022–2026',
+				body: '매년 9월 AI 종목과 과학퀴즈에 출전합니다. 2026년에는 두 종목 모두 이겼습니다. 연도별 결과는 연혁에 있습니다.',
+				tags: ['AI 종목', '과학퀴즈']
+			},
+			{
+				id: 'rlbot-2025',
+				group: 'competition',
+				name: 'RLBot Championship 2025',
+				tagline: '출전',
+				body: '로켓리그 봇 국제 대회. 강화학습으로 만든 봇으로 머신러닝 부문에 출전했습니다.',
+				tags: ['로켓리그', '국제 대회']
+			},
+			{
+				id: 'isttech-2026-blackout',
+				group: 'competition',
+				name: '2026 IST-TECH · BlackOut',
+				tagline: '우승',
+				body: 'Unity 게임 BlackOut의 규칙을 C++로 비트 단위까지 똑같이 옮긴 병렬 시뮬레이터를 만들어 학습 속도를 끌어올리고, PPO 리그 학습으로 에이전트를 만들었습니다.',
+				tags: ['PPO', '멀티 에이전트', 'C++']
+			},
+			{
+				id: 'isttech-2026-datathon',
+				group: 'competition',
+				name: '2026 IST-TECH IT ARENA DATATHON',
+				tagline: '1위 · 3위',
+				body: 'FPS 게임 오디오에서 총성·재장전·발소리 등을 20ms 단위로 찾아내는 사운드 이벤트 검출 대회. Vlab에서 나간 두 팀이 1위와 3위를 했습니다.',
+				tags: ['오디오', '데이터톤']
+			},
+			{
+				id: 'isttech-2025',
+				group: 'competition',
+				name: '2025 IST-TECH AI Video Game Project',
+				tagline: '우승',
+				body: '게임 Immortal Suffering에서 적을 물리치며 목표 지점까지 가장 빨리 도착하는 에이전트를 겨루는 대회.',
+				tags: ['강화학습', '게임 AI']
 			},
 			{
 				id: 'nn101',
+				group: 'other',
 				name: 'NN101',
 				tagline: '신입 부원용 딥러닝 입문 과정',
 				body: '회귀부터 분류, MLP, CNN, RNN, Transformer까지. 자료와 과제는 매주 공개하고 강의도 병행. 2026년 1월 AI Winter Camp로 확장.',
 				tags: ['교육', '커리큘럼']
 			},
 			{
+				id: 'pikachu',
+				group: 'other',
+				name: '피카츄 배구',
+				tagline: '신입 부원 강화학습 프로젝트',
+				body: '고전 게임 피카츄 배구를 무대로, 신입 부원이 보상 함수를 직접 설계해 PPO self-play로 에이전트를 학습시킵니다.',
+				tags: ['교육', 'PPO']
+			},
+			{
+				id: 'servers',
+				group: 'other',
+				name: '동아리 GPU 서버',
+				tagline: '함께 쓰는 학습 서버와 모니터링 봇',
+				body: '부원들이 함께 쓰는 GPU 서버 여러 대를 직접 운영합니다. 서버마다 자원 사용량을 모아 Discord 봇으로 점유 현황을 보여 줍니다.',
+				tags: ['인프라', 'Discord 봇']
+			},
+			{
 				id: 'vlms',
+				group: 'other',
 				name: 'VLMS',
 				tagline: '학습 자료 아카이브',
-				body: '세미나 자료와 개념 정리를 한곳에 모아 공개하는 저장소.',
+				body: '세미나 자료와 개념 정리를 Quartz로 엮어 공개하는 위키.',
 				tags: ['아카이브', '위키']
 			}
 		]
@@ -184,6 +261,12 @@ export const ko: Dict = {
 		heading: '연혁',
 		lead: '2022년부터 지금까지',
 		entries: [
+			{
+				date: '2026',
+				title: '2026 IST-TECH: BlackOut 우승, 데이터톤 1위 · 3위',
+				body: 'BlackOut AI 대회 우승. IT ARENA DATATHON에서는 두 팀이 1위와 3위.',
+				highlight: true
+			},
 			{
 				date: '2026.09',
 				title: '2026 카포전: AI 종목 · 과학퀴즈 모두 승리',
@@ -204,8 +287,14 @@ export const ko: Dict = {
 			},
 			{
 				date: '2025',
-				title: 'Flex, RLBot Championship ML 결승 진출',
-				body: '동아리에서 만든 로켓리그 에이전트가 국제 대회 머신러닝 부문 결승까지 진출.'
+				title: '2025 IST-TECH AI Video Game Project 우승',
+				body: '게임 Immortal Suffering에서 목표 지점까지 가장 빨리 도착하는 에이전트로 우승.',
+				highlight: true
+			},
+			{
+				date: '2025',
+				title: 'RLBot Championship 2025 출전',
+				body: '동아리에서 만든 로켓리그 봇으로 국제 대회 머신러닝 부문에 출전.'
 			},
 			{
 				date: '2024.09',
@@ -245,7 +334,13 @@ export const ko: Dict = {
 				title: '봄 소풍',
 				alt: 'KAIST 캠퍼스 잔디밭에서 돗자리를 펴고 다 함께 모인 Vlab 부원들'
 			}
-		]
+		],
+		upcoming: [
+			{ title: '학생문화제 부스: AI와 한판' },
+			{ title: 'Vlab 네컷' },
+			{ title: "직접 만든 Ren'Py 게임" }
+		],
+		photoPending: '사진 준비 중'
 	},
 	join: {
 		// The one page in 존댓말 rather than 개조식: it is the page that talks

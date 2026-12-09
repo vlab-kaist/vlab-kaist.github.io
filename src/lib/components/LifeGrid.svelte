@@ -61,6 +61,19 @@
 			</figure>
 		</li>
 	{/each}
+	<!-- Occasions whose photos have not arrived. The tile keeps the photo's
+	     frame and caption so the grid already has its final shape; the text
+	     inside is not an image, so it carries no alt. -->
+	{#each dict.life.upcoming as item (item.title)}
+		<li class="reveal">
+			<figure>
+				<div class="pending">
+					<span>{dict.life.photoPending}</span>
+				</div>
+				<figcaption>{item.title}</figcaption>
+			</figure>
+		</li>
+	{/each}
 </ul>
 
 <style>
@@ -94,6 +107,19 @@
 		aspect-ratio: 2.77;
 	}
 
+	/* Same frame as a photo in the third row and beyond (1.76, below), so a
+	   real photo can replace it without the row shifting. */
+	.pending {
+		aspect-ratio: 1.76;
+		display: grid;
+		place-items: center;
+		border-radius: var(--radius-photo);
+		border: 1px dashed var(--border);
+		background: var(--surface);
+		color: var(--text-muted);
+		font-size: var(--text-sm);
+	}
+
 	li:nth-child(n + 3) figure :global(picture) {
 		aspect-ratio: 1.76;
 	}
@@ -116,7 +142,8 @@
 		/* Ratios relax as the columns get wider, or the wide item flattens into
 		   a letterbox. */
 		figure :global(picture),
-		li:nth-child(n + 3) figure :global(picture) {
+		li:nth-child(n + 3) figure :global(picture),
+		.pending {
 			aspect-ratio: 1.5;
 		}
 

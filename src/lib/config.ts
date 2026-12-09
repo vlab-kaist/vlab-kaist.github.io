@@ -6,7 +6,7 @@
  * If Vlab ever moves to a custom domain, change this one line and add a CNAME
  * file to static/.
  */
-export const SITE_URL = 'https://vlab-kaist.github.io';
+export const SITE_URL = 'https://vlab.club';
 
 export const GITHUB_ORG = 'https://github.com/vlab-kaist';
 

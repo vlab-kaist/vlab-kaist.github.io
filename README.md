@@ -1,6 +1,6 @@
 # vlab-kaist.github.io
 
-Vlab 동아리 웹사이트. <https://vlab-kaist.github.io>
+Vlab 동아리 웹사이트. <https://vlab.club>
 
 SvelteKit 2 + Svelte 5 로 만든 정적 사이트입니다. 한국어(`/`)와 영어(`/en/`)를 제공합니다.
 
